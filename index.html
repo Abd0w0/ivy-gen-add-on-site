@@ -2,90 +2,172 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>🌿 Ivies Generator for Blender</title>
+  <title>🌿 Ivies Generator</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Procedural Ivy Generator for Blender 4.5+. Grow surface-aware vines with branches, leaves, gravity, and full control.">
-  <meta property="og:title" content="Ivies Generator for Blender">
-  <meta property="og:description" content="Procedural Ivy Generator for Blender 4.5+. Surface-aware, branches, leaves, projection, gravity, and more.">
-  <meta property="og:image" content="https://assets.superhivemarket.com/cache/870ab14bf5815a5bfcdf3d0db04357c9.gif">
-  <meta property="og:type" content="website">
 </head>
-<body style="font-family:Arial, sans-serif; color:#f5f5f5; background:#111; line-height:1.6; text-align:center;">
+<body style="margin:0;padding:0;font-family:Arial,Helvetica,sans-serif;
+             color:#f5f5f5;
+             background:
+               radial-gradient(1200px 600px at 10% -10%, #1a3a26 0%, rgba(26,58,38,0) 60%),
+               radial-gradient(1200px 600px at 110% 10%, #2a2a52 0%, rgba(42,42,82,0) 60%),
+               linear-gradient(#0e0f11,#0b0b0d);">
 
-  <!-- HEADER -->
-  <h1 style="font-size:2.5em; margin-top:30px;">🌿 IVIES GENERATOR</h1>
-  <p><b>Blender 4.5+</b> • Procedural ivy that hugs your surfaces — fast, clean, believable.</p>
+<!-- WRAPPER -->
+<div style="max-width:1000px;margin:0 auto;padding:28px;">
 
-  <!-- BUY BUTTON -->
-  <p style="margin:20px 0;">
-    <a href="https://superhivemarket.com/products/YOUR-PRODUCT-SLUG"
-       target="_blank"
-       style="background:#27ae60; color:#fff; text-decoration:none; padding:15px 30px; font-size:1.2em; border-radius:8px;">
-       🚀 Get It on Superhive
-    </a>
-  </p>
+  <!-- HERO -->
+  <div style="background:rgba(17,17,19,.85); border:1px solid #242428; border-radius:16px; padding:28px; text-align:center; box-shadow:0 8px 30px rgba(0,0,0,.25);">
+    <h1 style="margin:0 0 8px 0; letter-spacing:.6px; text-transform:uppercase;">🌿 Ivies Generator</h1>
+    <p style="margin:0 0 18px 0; opacity:.9;"><b>Blender 4.5+</b> • Procedural, surface‑aware ivy for cinematic environments — fast, clean, believable.</p>
 
-  <hr style="margin:40px auto; width:60%; border:0; border-top:1px solid #444;">
+    <!-- HERO MEDIA WITH OVERLAY TEXT -->
+    <div style="position:relative; border-radius:12px; overflow:hidden; outline:1px solid #2a2a2e;">
+      <img src="https://assets.superhivemarket.com/cache/870ab14bf5815a5bfcdf3d0db04357c9.gif" alt="Ivies demo"
+           style="width:100%; display:block;">
+      <!-- Top-left badges -->
+      <div style="position:absolute; top:10px; left:10px; display:flex; gap:8px;">
+        <span style="background:#2ecc71;color:#0c0f0d;padding:6px 10px;border-radius:999px;font-weight:700;font-size:12px;">Surface‑Aware</span>
+        <span style="background:#00c2ff;color:#0c0f0d;padding:6px 10px;border-radius:999px;font-weight:700;font-size:12px;">Non‑Destructive</span>
+      </div>
+      <!-- Bottom gradient title -->
+      <div style="position:absolute; inset:auto 0 0 0; padding:18px;
+                  background:linear-gradient(180deg,transparent,rgba(0,0,0,.55));
+                  text-align:left;">
+        <div style="font-size:18px; font-weight:700;">Grow believable ivy in minutes</div>
+        <div style="opacity:.8; font-size:13px;">Leaves • Branches • Projection • Gravity</div>
+      </div>
+    </div>
+  </div>
 
-  <!-- PREVIEW -->
-  <h2>🎥 Preview</h2>
-  <p><img src="https://assets.superhivemarket.com/cache/870ab14bf5815a5bfcdf3d0db04357c9.gif" alt="Ivies Generator Live GIF" style="max-width:90%; border-radius:10px;"></p>
-  <p>
-    <iframe width="560" height="315"
-            src="https://www.youtube.com/embed/psRyYLYL0Ao"
-            title="Ivies Generator Tutorial"
-            frameborder="0"
-            allowfullscreen
-            style="max-width:90%; border-radius:10px;">
-    </iframe>
-  </p>
+  <!-- CONTROL CHIPS (quick highlights) -->
+  <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:16px 6px;">
+    <div style="background:rgba(30,30,36,.9); padding:8px 12px; border-radius:999px; font-size:13px; border:1px solid #2a2a2e;">🧲 Surface‑aware projection</div>
+    <div style="background:rgba(30,30,36,.9); padding:8px 12px; border-radius:999px; font-size:13px; border:1px solid #2a2a2e;">🍃 Leaves density</div>
+    <div style="background:rgba(30,30,36,.9); padding:8px 12px; border-radius:999px; font-size:13px; border:1px solid #2a2a2e;">🌿 Branches density</div>
+    <div style="background:rgba(30,30,36,.9); padding:8px 12px; border-radius:999px; font-size:13px; border:1px solid #2a2a2e;">🌱 Sub branches</div>
+    <div style="background:rgba(30,30,36,.9); padding:8px 12px; border-radius:999px; font-size:13px; border:1px solid #2a2a2e;">🧷 Gravity</div>
+  </div>
 
-  <hr style="margin:40px auto; width:60%; border:0; border-top:1px solid #444;">
+  <!-- FEATURES: exact controls -->
+  <div style="display:flex; flex-wrap:wrap; gap:16px; margin-top:8px;">
 
-  <!-- GALLERY -->
-  <h2>📸 Gallery</h2>
-  <table align="center" cellspacing="15">
-    <tr>
-      <td><img src="https://assets.superhivemarket.com/cache/d92a92462e04f3e321baaaf2d7f7b563.png" alt="shot 1" style="max-width:250px; border-radius:8px;"></td>
-      <td><img src="https://assets.superhivemarket.com/cache/cb7381f38e31302dde49f0d75dcebbd5.png" alt="shot 2" style="max-width:250px; border-radius:8px;"></td>
-      <td><img src="https://assets.superhivemarket.com/cache/7d60bbda24ba8214637473fb67a366ca.png" alt="shot 3" style="max-width:250px; border-radius:8px;"></td>
-    </tr>
-    <tr>
-      <td><img src="https://assets.superhivemarket.com/cache/d3af8ca53d2de4af55a5ab8803212d4c.png" alt="shot 4" style="max-width:250px; border-radius:8px;"></td>
-      <td><img src="https://assets.superhivemarket.com/cache/9256128cc74812a9d9219b5117dd8bc0.png" alt="shot 5" style="max-width:250px; border-radius:8px;"></td>
-      <td></td>
-    </tr>
-  </table>
+    <div style="flex:1 1 300px; background:rgba(18,18,20,.9); border:1px solid #242428; border-radius:12px; padding:16px;">
+      <h3 style="margin:0 0 6px 0;">🌸 Flowers — Color</h3>
+      <p style="margin:0; opacity:.9;">Tint your flowers instantly to match the scene palette.</p>
+    </div>
 
-  <hr style="margin:40px auto; width:60%; border:0; border-top:1px solid #444;">
+    <div style="flex:1 1 300px; background:rgba(18,18,20,.9); border:1px solid #242428; border-radius:12px; padding:16px;">
+      <h3 style="margin:0 0 6px 0;">🌸 Flowers — Density</h3>
+      <p style="margin:0; opacity:.9;">Increase or reduce flowers distribution with a single slider.</p>
+    </div>
 
-  <!-- FEATURES -->
-  <h2>🍃 What it does</h2>
-  <table align="center" cellspacing="20" style="margin:auto;">
-    <tr>
-      <td>🟢 <b>Surface-Aware</b></td>
-      <td>🌿 <b>Branches</b></td>
-      <td>🍃 <b>Leaves</b></td>
-    </tr>
-    <tr>
-      <td>🧲 <b>Projection</b></td>
-      <td>🌗 <b>Gravity</b></td>
-      <td>🎲 <b>Seed</b></td>
-    </tr>
-  </table>
+    <div style="flex:1 1 300px; background:rgba(18,18,20,.9); border:1px solid #242428; border-radius:12px; padding:16px;">
+      <h3 style="margin:0 0 6px 0;">🍃 Leaves Density</h3>
+      <p style="margin:0; opacity:.9;">Control foliage fullness for light coverage or lush growth.</p>
+    </div>
 
-  <hr style="margin:40px auto; width:60%; border:0; border-top:1px solid #444;">
+    <div style="flex:1 1 300px; background:rgba(18,18,20,.9); border:1px solid #242428; border-radius:12px; padding:16px;">
+      <h3 style="margin:0 0 6px 0;">🧲 Projection Strength</h3>
+      <p style="margin:0; opacity:.9;">Adjust how tightly ivy clings to walls, arches, and props.</p>
+    </div>
+
+    <div style="flex:1 1 300px; background:rgba(18,18,20,.9); border:1px solid #242428; border-radius:12px; padding:16px;">
+      <h3 style="margin:0 0 6px 0;">🌿 Branches Density</h3>
+      <p style="margin:0; opacity:.9;">Balance number of main branches for your shot.</p>
+    </div>
+
+    <div style="flex:1 1 300px; background:rgba(18,18,20,.9); border:1px solid #242428; border-radius:12px; padding:16px;">
+      <h3 style="margin:0 0 6px 0;">🌱 Sub branches</h3>
+      <p style="margin:0; opacity:.9;">Add extra twigs for richer, more organic structure.</p>
+    </div>
+
+    <div style="flex:1 1 300px; background:rgba(18,18,20,.9); border:1px solid #242428; border-radius:12px; padding:16px;">
+      <h3 style="margin:0 0 6px 0;">🧷 Gravity</h3>
+      <p style="margin:0; opacity:.9;">Let vines hang naturally with optional gravity influence.</p>
+    </div>
+
+    <div style="flex:1 1 300px; background:rgba(18,18,20,.9); border:1px solid #242428; border-radius:12px; padding:16px;">
+      <h3 style="margin:0 0 6px 0;">⚙️ Non‑Destructive</h3>
+      <p style="margin:0; opacity:.9;">Tweak any parameter at any time — quick iterations.</p>
+    </div>
+
+  </div>
 
   <!-- WORKFLOW -->
-  <h2>⚡ Workflow</h2>
-  <p>🌿 Grow → 🎯 Pick Surface → 🍃 Detail → 📹 Render</p>
+  <div style="margin-top:26px; background:rgba(17,17,19,.85); border:1px solid #242428; border-radius:14px; padding:20px;">
+    <h2 style="margin:6px 0 12px 0; text-align:center;">Quick Workflow</h2>
+    <div style="display:flex; flex-wrap:wrap; gap:12px;">
+      <div style="flex:1 1 280px; background:#121214; border:1px solid #1f1f22; border-radius:12px; padding:16px;">
+        <h3 style="margin:0 0 6px 0;">1) Grow</h3>
+        <p style="margin:0; opacity:.9;">Add the Ivy generator and set leaves/branches density.</p>
+      </div>
+      <div style="flex:1 1 280px; background:#121214; border:1px solid #1f1f22; border-radius:12px; padding:16px;">
+        <h3 style="margin:0 0 6px 0;">2) Project</h3>
+        <p style="margin:0; opacity:.9;">Dial projection strength for clean, surface‑aware results.</p>
+      </div>
+      <div style="flex:1 1 280px; background:#121214; border:1px solid #1f1f22; border-radius:12px; padding:16px;">
+        <h3 style="margin:0 0 6px 0;">3) Refine</h3>
+        <p style="margin:0; opacity:.9;">Add sub branches, adjust gravity, and set flowers.</p>
+      </div>
+    </div>
+  </div>
 
-  <hr style="margin:40px auto; width:60%; border:0; border-top:1px solid #444;">
+  <!-- TUTORIAL (no time) -->
+  <div style="margin-top:26px; text-align:center;">
+    <h2 style="margin:6px 0 14px 0;">🎥 Tutorial</h2>
+    <iframe width="720" height="405" src="https://www.youtube.com/embed/psRyYLYL0Ao"
+            title="Ivies Generator Tutorial" frameborder="0" allowfullscreen
+            style="max-width:100%; border-radius:12px; box-shadow:0 10px 32px rgba(0,0,0,.35);"></iframe>
+  </div>
 
-  <!-- FOOTER -->
-  <footer style="margin:40px 0; font-size:0.9em; color:#aaa;">
-    © 2025 Ivies Generator • Built for Blender Artists 🌍
-  </footer>
+  <!-- GALLERY -->
+  <div id="gallery" style="margin-top:28px;">
+    <h2 style="text-align:center;margin:6px 0 14px 0;">📸 Gallery</h2>
+    <div style="display:flex; flex-wrap:wrap; gap:12px; justify-content:center;">
+      <div style="position:relative; width:31%; min-width:240px; border-radius:12px; overflow:hidden; outline:1px solid #2a2a2e;">
+        <img src="https://assets.superhivemarket.com/cache/d92a92462e04f3e321baaaf2d7f7b563.png" alt="Facade ivy" style="width:100%; display:block;">
+        <div style="position:absolute; inset:auto 0 0 0; padding:10px 12px; background:linear-gradient(180deg,transparent,rgba(0,0,0,.55)); font-size:12px; opacity:.95;">
+          Facade coverage • Surface aware
+        </div>
+      </div>
+      <div style="position:relative; width:31%; min-width:240px; border-radius:12px; overflow:hidden; outline:1px solid #2a2a2e;">
+        <img src="https://assets.superhivemarket.com/cache/cb7381f38e31302dde49f0d75dcebbd5.png" alt="Arch vines" style="width:100%; display:block;">
+        <div style="position:absolute; inset:auto 0 0 0; padding:10px 12px; background:linear-gradient(180deg,transparent,rgba(0,0,0,.55)); font-size:12px; opacity:.95;">
+          Arches & corners • Clean projection
+        </div>
+      </div>
+      <div style="position:relative; width:31%; min-width:240px; border-radius:12px; overflow:hidden; outline:1px solid #2a2a2e;">
+        <img src="https://assets.superhivemarket.com/cache/7d60bbda24ba8214637473fb67a366ca.png" alt="Corner growth" style="width:100%; display:block;">
+        <div style="position:absolute; inset:auto 0 0 0; padding:10px 12px; background:linear-gradient(180deg,transparent,rgba(0,0,0,.55)); font-size:12px; opacity:.95;">
+          Branch balance • Leaves density
+        </div>
+      </div>
+      <div style="position:relative; width:31%; min-width:240px; border-radius:12px; overflow:hidden; outline:1px solid #2a2a2e;">
+        <img src="https://assets.superhivemarket.com/cache/d3af8ca53d2de4af55a5ab8803212d4c.png" alt="Dense clusters" style="width:100%; display:block;">
+        <div style="position:absolute; inset:auto 0 0 0; padding:10px 12px; background:linear-gradient(180deg,transparent,rgba(0,0,0,.55)); font-size:12px; opacity:.95;">
+          Lush coverage • Sub branches
+        </div>
+      </div>
+      <div style="position:relative; width:31%; min-width:240px; border-radius:12px; overflow:hidden; outline:1px solid #2a2a2e;">
+        <img src="https://assets.superhivemarket.com/cache/9256128cc74812a9d9219b5117dd8bc0.png" alt="Light scattering" style="width:100%; display:block;">
+        <div style="position:absolute; inset:auto 0 0 0; padding:10px 12px; background:linear-gradient(180deg,transparent,rgba(0,0,0,.55)); font-size:12px; opacity:.95;">
+          Natural look • Fast to iterate
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div style="text-align:center; margin:28px 0 6px 0;">
+    <a href="https://superhivemarket.com/products/YOUR-PRODUCT-SLUG" target="_blank" rel="noopener"
+       style="background:#2ecc71;color:#0c0f0d;text-decoration:none;padding:16px 28px;border-radius:10px;
+              font-weight:800; display:inline-block; box-shadow:0 10px 28px rgba(46,204,113,.25);">
+      ✨ Get Ivies Generator
+    </a>
+    <div style="font-size:12px; opacity:.7; margin-top:8px;">Secure checkout on Superhive</div>
+  </div>
+
+</div> <!-- /wrapper -->
 
 </body>
 </html>
